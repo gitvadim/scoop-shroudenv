@@ -1,19 +1,19 @@
 {
-    "version": "1.0.3",
+    "version": "1.0.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gitvadim/shroudenv/releases/download/v1.0.3/shroudenv_1.0.3_windows_amd64.zip",
+            "url": "https://github.com/gitvadim/shroudenv/releases/download/v1.0.4/shroudenv_1.0.4_windows_amd64.zip",
             "bin": [
                 "shroudenv.exe"
             ],
-            "hash": "015186c0a6baf2f3c58ebfbfa5fc52603c82397bacd88e741fdb242c4c0b2cbe"
+            "hash": "25aafc01b90cc05d5804e6eeb7042ab0769d012781d06939f86ff02b5d11ff46"
         },
         "arm64": {
-            "url": "https://github.com/gitvadim/shroudenv/releases/download/v1.0.3/shroudenv_1.0.3_windows_arm64.zip",
+            "url": "https://github.com/gitvadim/shroudenv/releases/download/v1.0.4/shroudenv_1.0.4_windows_arm64.zip",
             "bin": [
                 "shroudenv.exe"
             ],
-            "hash": "7462fd3c370c31b547fbe18de2f397c0f29697b8225ef2cefd363b47265fa1cb"
+            "hash": "f7d95d8aa59cd7cbf2e6c7eba24abe89a961360212d96e3f5f1a53a071aa6207"
         }
     },
     "homepage": "https://github.com/gitvadim/shroudenv",
